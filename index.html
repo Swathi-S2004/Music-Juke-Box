@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>🎶 90s Tamil Mood-Based Jukebox 🎵</title>
+  <link rel="stylesheet" href="./style.css">
+
+</head>
+
+<body id="page">
+  <h1>🎧 90s Tamil Mood-Based Music & Quotes 🎶</h1>
+  <p>Select your mood to see matching songs and quotes</p>
+
+  <select id="mood">
+    <option value="">-- Choose Mood --</option>
+    <option value="happy">Happy 😊</option>
+    <option value="romantic">Romantic 💖</option>
+    <option value="sad">Sad 😢</option>
+    <option value="energetic">Energetic 😎</option>
+  </select>
+
+  <button onclick="showMood()">Show Results</button>
+
+  <div id="quote" class="quote-box"></div>
+  <div id="songList" class="songs"></div>
+
+  <script src="./script.js">
+  </script>
+</body>
+</html>
